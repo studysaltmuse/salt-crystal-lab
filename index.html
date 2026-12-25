@@ -224,7 +224,7 @@
       waterLevel = Math.max(0.45, waterLevel - 0.00035);
       // スライダーは0.1刻みなので、小さな増加を毎回丸めると永遠に増えない。
       // 一定ステップごとに0.1ずつ上げて、蒸発の効果が見えるようにする。
-      if (++evapTick >= 240) {
+      if (++evapTick >= 900) {
         evapTick = 0;
         concEl.value = Math.min(45, conc + 0.1).toFixed(1);
       }
